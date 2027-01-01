@@ -55,14 +55,14 @@
   padding: 0.8rem 1.375rem;
   border-radius: var(--radius);
   background: var(--accent);
-  color: #fff;
+  color: var(--on-accent);
   font-weight: 700;
   text-decoration: none;
   transition: background-color 150ms;
 }
 
 .cv:hover {
-  background: var(--accent-dark);
+  background: var(--accent-hover);
 }
 
 @media (max-width: 52rem) {

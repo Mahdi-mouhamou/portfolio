@@ -14,6 +14,8 @@ export const fr: Content = {
     skills: "Compétences",
     contact: "Contact",
     language: "Langue",
+    toDark: "Passer en mode sombre",
+    toLight: "Passer en mode clair",
   },
   hero: {
     role: "Développeur full-stack",

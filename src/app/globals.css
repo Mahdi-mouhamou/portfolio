@@ -1,11 +1,16 @@
+/* Thème clair par défaut ; data-theme est posé sur <html> par lib/theme.ts */
 :root {
+  color-scheme: light;
+
   --bg: #ffffff;
   --panel: #f4f4f4;
   --border: #d6d6d6;
   --ink: #1a1a1a;
   --muted: #595959;
   --accent: #1a1a1a;
-  --accent-dark: #000000;
+  --accent-hover: #000000;
+  --on-accent: #ffffff;
+  --field-border: #767676;
 
   /* Carte des migrations et monogramme uniquement */
   --line-shop: #d9540b;
@@ -19,6 +24,25 @@
   --section: clamp(3.5rem, 7vw, 5.5rem);
   --label-col: 17rem;
   --radius: 0.625rem;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #1b1b1b;
+  --panel: #292929;
+  --border: #404040;
+  --ink: #ececec;
+  --muted: #b0b0b0;
+  --accent: #ececec;
+  --accent-hover: #ffffff;
+  --on-accent: #1b1b1b;
+  --field-border: #8a8a8a;
+
+  /* Mêmes teintes, éclaircies pour rester visibles sur fond sombre */
+  --line-shop: #f07a35;
+  --line-job: #bd6be0;
+  --line-fibladi: #55b02f;
 }
 
 *,

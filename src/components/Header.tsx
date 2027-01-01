@@ -3,6 +3,7 @@ import { person } from "@/content/site";
 import type { Content, Locale } from "@/content/types";
 import styles from "./Header.module.css";
 import { Logo } from "./Monogram";
+import { ThemeToggle } from "./ThemeToggle";
 
 const languages: { locale: Locale; short: string; name: string }[] = [
   { locale: "fr", short: "FR", name: "Français" },
@@ -25,21 +26,24 @@ export function Header({ locale, t }: { locale: Locale; t: Content }) {
           <a href="#skills">{t.nav.skills}</a>
           <a href="#contact">{t.nav.contact}</a>
         </nav>
-        {/* Chaque langue a son propre layout racine : un lien simple recharge la page et l'attribut lang. */}
-        <nav className={styles.languages} aria-label={t.nav.language}>
-          {languages.map((l) => (
-            <a
-              key={l.locale}
-              href={localePath[l.locale]}
-              hrefLang={l.locale}
-              lang={l.locale}
-              aria-label={`${l.short}, ${l.name}`}
-              aria-current={l.locale === locale ? "page" : undefined}
-            >
-              {l.short}
-            </a>
-          ))}
-        </nav>
+        <div className={styles.tools}>
+          {/* Chaque langue a son propre layout racine : un lien simple recharge la page et l'attribut lang. */}
+          <nav className={styles.languages} aria-label={t.nav.language}>
+            {languages.map((l) => (
+              <a
+                key={l.locale}
+                href={localePath[l.locale]}
+                hrefLang={l.locale}
+                lang={l.locale}
+                aria-label={`${l.short}, ${l.name}`}
+                aria-current={l.locale === locale ? "page" : undefined}
+              >
+                {l.short}
+              </a>
+            ))}
+          </nav>
+          <ThemeToggle toDark={t.nav.toDark} toLight={t.nav.toLight} />
+        </div>
       </div>
     </header>
   );

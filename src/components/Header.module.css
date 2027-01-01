@@ -53,10 +53,16 @@
   text-decoration: underline;
 }
 
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
 .languages {
   display: flex;
   gap: 0.25rem;
-  margin-left: auto;
 }
 
 .languages a {

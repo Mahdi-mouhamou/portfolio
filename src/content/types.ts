@@ -31,6 +31,8 @@ export type Content = {
     skills: string;
     contact: string;
     language: string;
+    toDark: string;
+    toLight: string;
   };
   hero: {
     role: string;

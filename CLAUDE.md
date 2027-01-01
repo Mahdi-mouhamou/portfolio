@@ -34,13 +34,15 @@ The text comes from the CV served at `public/cv.pdf`. Keep the site and the CV c
 
 **Migration map.** `MigrationMap.tsx` draws one line per site across the `stages` Laravel, React and Next.js, and shows the selected site's screenshot. `mapSites` in `site.ts` must stay sorted by `start`, because the shared station capsules span the first N rows. `planned: true` draws the last step dashed. The grid in `MigrationMap.module.css` assumes 3 stages and 4 lines.
 
-Only `MigrationMap` and `ContactForm` are client components.
+Only `MigrationMap`, `ContactForm` and `ThemeToggle` are client components.
 
 **Design rules.** The owner rejects anything that looks AI-generated: earlier versions with Overpass, a pale blue-grey background with a petrol accent, oversized titles and heavy/light title contrast were all refused. What was kept:
 - Arial (system font, no web font), in 400 and 700, without negative letter-spacing.
 - White page, near-black text and accent. Colour comes only from the orange, purple and green lines of the map and the MM monogram (`Monogram.tsx`), which are the real colours of the Fibladi sites.
 - Variables are in `src/app/globals.css`; `opengraph-image.tsx` and `icon.svg` repeat the values as hex because CSS variables do not work there.
 - Motion only follows a user action and respects `prefers-reduced-motion`.
+
+**Light and dark mode.** `data-theme` on `<html>` is the single source of truth. An inline script from `lib/theme.ts`, in the `<head>` of both root layouts, sets it before first paint from `localStorage`, or from the system preference if the visitor never chose. `ThemeToggle` only flips it. Never hardcode a colour in a CSS module: define it in both blocks of `globals.css`, with at least 4.5:1 contrast for text and 3:1 for the map lines. `themeColors` repeats `--bg` for the browser bar.
 
 **Sticky header.** On mobile the header has a negative `top`, so only the navigation row stays visible while scrolling. That value depends on the height of the logo row in `Header.module.css`. `scroll-padding-top` in `globals.css` keeps anchors and focused elements below it.
 
