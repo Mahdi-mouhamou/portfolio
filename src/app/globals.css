@@ -1,0 +1,127 @@
+:root {
+  --bg: #edf2f5;
+  --surface: #ffffff;
+  --ink: #14212b;
+  --muted: #4d5c66;
+  --petrol: #1f4e5f;
+  --petrol-dark: #163a47;
+
+  /* Carte des migrations et monogramme uniquement */
+  --line-shop: #d9540b;
+  --line-job: #8400b1;
+  --line-fibladi: #248c00;
+
+  --font-display: var(--font-overpass), "Helvetica Neue", Arial, sans-serif;
+  --font-body: var(--font-source-sans), "Segoe UI", Arial, sans-serif;
+
+  --page: 72rem;
+  --gutter: clamp(1.125rem, 4vw, 3rem);
+  --section: clamp(4rem, 9vw, 7rem);
+  --label-col: 17rem;
+  --radius: 0.625rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: var(--petrol);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:focus-visible {
+  outline: 3px solid var(--petrol);
+  outline-offset: 3px;
+  border-radius: 0.25rem;
+}
+
+[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
