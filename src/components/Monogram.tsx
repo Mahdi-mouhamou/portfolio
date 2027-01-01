@@ -16,15 +16,15 @@ export const MONOGRAM_STATIONS: { x: number; y: number; color?: string }[] = [
 export function Monogram({ className }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 260 140" aria-hidden="true" focusable="false">
-      <path d={MONOGRAM_PATH} fill="none" stroke="var(--petrol)" strokeWidth="14" strokeLinejoin="round" />
+      <path d={MONOGRAM_PATH} fill="none" stroke="var(--accent)" strokeWidth="14" strokeLinejoin="round" />
       {MONOGRAM_STATIONS.map(({ x, y, color }) => (
         <circle
           key={`${x}-${y}`}
           cx={x}
           cy={y}
           r="10"
-          fill={color ?? "var(--surface)"}
-          stroke={color ? "var(--surface)" : "var(--petrol)"}
+          fill={color ?? "var(--bg)"}
+          stroke={color ? "var(--bg)" : "var(--accent)"}
           strokeWidth="5"
         />
       ))}
@@ -35,7 +35,7 @@ export function Monogram({ className }: { className?: string }) {
 export function Logo({ className }: { className?: string }) {
   return (
     <svg className={className} viewBox="0 0 122 140" aria-hidden="true" focusable="false">
-      <path d="M16 124V20l45 45 45-45v104" fill="none" stroke="var(--petrol)" strokeWidth="18" strokeLinejoin="round" strokeLinecap="round" />
+      <path d="M16 124V20l45 45 45-45v104" fill="none" stroke="var(--accent)" strokeWidth="18" strokeLinejoin="round" strokeLinecap="round" />
       <circle cx="61" cy="65" r="15" fill="var(--line-shop)" stroke="var(--bg)" strokeWidth="6" />
     </svg>
   );

@@ -23,19 +23,19 @@ export default function OpenGraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 80,
-          background: "#edf2f5",
-          color: "#14212b",
+          background: "#ffffff",
+          color: "#1a1a1a",
         }}
       >
         <svg width="460" height="248" viewBox="0 0 260 140">
-          <path d={MONOGRAM_PATH} fill="none" stroke="#1f4e5f" strokeWidth="14" strokeLinejoin="round" />
+          <path d={MONOGRAM_PATH} fill="none" stroke="#1a1a1a" strokeWidth="14" strokeLinejoin="round" />
           {MONOGRAM_STATIONS.map(({ x, y, color }) => (
-            <circle key={`${x}-${y}`} cx={x} cy={y} r="10" fill={color ? lineColors[color] : "#fff"} stroke={color ? "#fff" : "#1f4e5f"} strokeWidth="5" />
+            <circle key={`${x}-${y}`} cx={x} cy={y} r="10" fill={color ? lineColors[color] : "#fff"} stroke={color ? "#fff" : "#1a1a1a"} strokeWidth="5" />
           ))}
         </svg>
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 84, fontWeight: 700 }}>{person.name}</div>
-          <div style={{ fontSize: 40, color: "#4d5c66" }}>{stages.join(" → ")}</div>
+          <div style={{ fontSize: 40, color: "#595959" }}>{stages.join(" → ")}</div>
         </div>
       </div>
     ),

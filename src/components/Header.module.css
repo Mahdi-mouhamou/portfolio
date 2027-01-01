@@ -1,7 +1,15 @@
 .header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
   max-width: var(--page);
   margin-inline: auto;
-  padding: 1.25rem var(--gutter);
+  padding: 0.75rem var(--gutter);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -14,7 +22,7 @@
   top: -5rem;
   z-index: 10;
   padding: 0.75rem 1rem;
-  background: var(--surface);
+  background: var(--bg);
 }
 
 .skip:focus {
@@ -23,7 +31,7 @@
 
 .logo svg {
   display: block;
-  height: 2.5rem;
+  height: 2.25rem;
   width: auto;
 }
 
@@ -55,16 +63,30 @@
   padding: 0.375rem 0.625rem;
   border-radius: 0.375rem;
   font-weight: 700;
-  font-size: 1.125rem;
+  font-size: 0.9375rem;
   color: var(--muted);
 }
 
 .languages a[aria-current] {
-  background: var(--surface);
+  background: var(--panel);
   color: var(--ink);
 }
 
+/* Sur mobile, le logo et la langue défilent ; seule la ligne de navigation reste fixe. */
 @media (max-width: 44rem) {
+  .header {
+    top: -3.25rem;
+  }
+
+  .header:has(:focus-visible) {
+    top: 0;
+  }
+
+  .inner {
+    padding-block: 0.75rem 0.25rem;
+    row-gap: 0.25rem;
+  }
+
   .nav {
     order: 3;
     width: 100%;

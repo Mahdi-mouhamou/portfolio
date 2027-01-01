@@ -11,8 +11,7 @@
 }
 
 .head h2 {
-  font-size: 2rem;
-  color: var(--petrol);
+  font-size: 1.625rem;
 }
 
 .head p {
@@ -64,7 +63,7 @@
   margin-block: 1.25rem;
   border: 3px solid var(--ink);
   border-radius: 1rem;
-  background: var(--surface);
+  background: var(--bg);
 }
 
 .line {
@@ -81,16 +80,16 @@
 }
 
 .line:hover {
-  background: rgb(255 255 255 / 0.55);
+  background: color-mix(in srgb, var(--panel) 55%, transparent);
 }
 
 .line[aria-pressed="true"] {
-  background: var(--surface);
+  background: var(--panel);
 }
 
 .name {
   padding-left: 0.875rem;
-  font-size: 1.3125rem;
+  font-size: 1.0625rem;
   font-weight: 700;
 }
 
@@ -130,7 +129,7 @@
 }
 
 .stop[data-planned]::after {
-  background: var(--surface);
+  background: var(--bg);
 }
 
 .legend {
@@ -139,7 +138,7 @@
   gap: 0.625rem;
   margin-top: 0.75rem;
   padding-left: 0.875rem;
-  font-size: 1.125rem;
+  font-size: 0.9375rem;
   color: var(--muted);
 }
 
@@ -151,13 +150,13 @@
 
 .figure {
   overflow: hidden;
+  border: 1px solid var(--border);
   border-radius: var(--radius);
-  background: var(--surface);
 }
 
 .screen {
   display: grid;
-  border-bottom: 1px solid var(--bg);
+  border-bottom: 1px solid var(--border);
 }
 
 .screen img {
@@ -206,6 +205,6 @@
 
   .name {
     padding-left: 0.625rem;
-    font-size: 1.1875rem;
+    font-size: 1rem;
   }
 }

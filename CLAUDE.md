@@ -36,6 +36,12 @@ The text comes from the CV served at `public/cv.pdf`. Keep the site and the CV c
 
 Only `MigrationMap` and `ContactForm` are client components.
 
-**Design rules.** Colours, fonts and spacing are CSS variables in `src/app/globals.css`. The orange, purple and green line colours are reserved for the map and the MM monogram (`Monogram.tsx`); `opengraph-image.tsx` and `icon.svg` repeat them as hex values because CSS variables do not work there. The only typeface is Alegreya Sans, in weights 400 and 700, without negative letter-spacing; the owner rejected Overpass with Source Sans 3 and the heavy/light title contrast as looking AI-generated. Motion only follows a user action and respects `prefers-reduced-motion`.
+**Design rules.** The owner rejects anything that looks AI-generated: earlier versions with Overpass, a pale blue-grey background with a petrol accent, oversized titles and heavy/light title contrast were all refused. What was kept:
+- Arial (system font, no web font), in 400 and 700, without negative letter-spacing.
+- White page, near-black text and accent. Colour comes only from the orange, purple and green lines of the map and the MM monogram (`Monogram.tsx`), which are the real colours of the Fibladi sites.
+- Variables are in `src/app/globals.css`; `opengraph-image.tsx` and `icon.svg` repeat the values as hex because CSS variables do not work there.
+- Motion only follows a user action and respects `prefers-reduced-motion`.
 
-Screenshots in `src/assets/` are 1280×800 captures of public pages. Avoid personal data, logged-in views and news photos in them.
+**Sticky header.** On mobile the header has a negative `top`, so only the navigation row stays visible while scrolling. That value depends on the height of the logo row in `Header.module.css`. `scroll-padding-top` in `globals.css` keeps anchors and focused elements below it.
+
+Screenshots in `src/assets/` are 1280×800 captures of the public home pages (the Projects page for loubaretanche.dz). Avoid personal data, logged-in views and news photos in them.
