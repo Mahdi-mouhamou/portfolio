@@ -13,7 +13,6 @@ export const en: Content = {
     experience: "Experience",
     skills: "Skills",
     contact: "Contact",
-    language: "Language",
     toDark: "Switch to dark mode",
     toLight: "Switch to light mode",
   },

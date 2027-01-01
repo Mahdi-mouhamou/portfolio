@@ -30,7 +30,6 @@ export type Content = {
     experience: string;
     skills: string;
     contact: string;
-    language: string;
     toDark: string;
     toLight: string;
   };

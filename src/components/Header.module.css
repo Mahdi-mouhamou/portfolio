@@ -42,46 +42,28 @@
 }
 
 .nav a,
-.languages a {
+.language {
   color: var(--ink);
   text-decoration: none;
   padding-block: 0.5rem;
 }
 
 .nav a:hover,
-.languages a:hover {
+.language:hover {
   text-decoration: underline;
 }
 
 .tools {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 1rem;
   margin-left: auto;
-}
-
-.languages {
-  display: flex;
-  gap: 0.25rem;
-}
-
-.languages a {
-  padding: 0.375rem 0.625rem;
-  border-radius: 0.375rem;
-  font-weight: 700;
-  font-size: 0.9375rem;
-  color: var(--muted);
-}
-
-.languages a[aria-current] {
-  background: var(--panel);
-  color: var(--ink);
 }
 
 /* Sur mobile, le logo et la langue défilent ; seule la ligne de navigation reste fixe. */
 @media (max-width: 44rem) {
   .header {
-    top: -3.25rem;
+    top: -3.625rem;
   }
 
   .header:has(:focus-visible) {
