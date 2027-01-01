@@ -1,0 +1,106 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
+  max-width: var(--page);
+  margin-inline: auto;
+  padding: 0.75rem var(--gutter);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 2.5rem;
+}
+
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 10;
+  padding: 0.75rem 1rem;
+  background: var(--bg);
+}
+
+.skip:focus {
+  top: 1rem;
+}
+
+.logo svg {
+  display: block;
+  height: 2.25rem;
+  width: auto;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.75rem;
+}
+
+.nav a,
+.languages a {
+  color: var(--ink);
+  text-decoration: none;
+  padding-block: 0.5rem;
+}
+
+.nav a:hover,
+.languages a:hover {
+  text-decoration: underline;
+}
+
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-left: auto;
+}
+
+.languages {
+  display: flex;
+}
+
+.languages a {
+  color: var(--muted);
+}
+
+.languages a + a::before {
+  content: "/";
+  display: inline-block;
+  margin-inline: 0.4rem;
+  color: var(--muted);
+}
+
+.languages a[aria-current] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+}
+
+/* Sur mobile, le logo et la langue défilent ; seule la ligne de navigation reste fixe. */
+@media (max-width: 44rem) {
+  .header {
+    top: -3.625rem;
+  }
+
+  .header:has(:focus-visible) {
+    top: 0;
+  }
+
+  .inner {
+    padding-block: 0.75rem 0.25rem;
+    row-gap: 0.25rem;
+  }
+
+  .nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.25rem 0.75rem;
+  }
+}
