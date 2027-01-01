@@ -15,11 +15,8 @@ export type MapRow = {
   note: string;
   color: string;
   start: number;
-  planned: boolean;
   image: StaticImageData;
 };
-
-const last = stages.length - 1;
 
 export function MigrationMap({ rows, labels }: { rows: MapRow[]; labels: Content["map"] }) {
   const [selected, setSelected] = useState<MapSiteId>(rows[0].id);
@@ -65,7 +62,7 @@ export function MigrationMap({ rows, labels }: { rows: MapRow[]; labels: Content
               >
                 <span className={styles.name}>{row.name}</span>
                 <span className="visually-hidden">
-                  {`: ${stages.slice(row.start).join(", ")}${row.planned ? ` (${labels.planned})` : ""}`}
+                  {`: ${stages.slice(row.start).join(", ")}`}
                 </span>
                 {stages.map((stage, index) => (
                   <span
@@ -74,16 +71,12 @@ export function MigrationMap({ rows, labels }: { rows: MapRow[]; labels: Content
                     className={styles.stop}
                     data-stop={index >= row.start || undefined}
                     data-track={index > row.start || undefined}
-                    data-planned={(row.planned && index === last) || undefined}
                   />
                 ))}
               </button>
             ))}
           </div>
 
-          <p className={styles.legend} aria-hidden="true">
-            <span /> {labels.planned}
-          </p>
         </div>
 
         <figure className={styles.figure}>

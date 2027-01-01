@@ -12,7 +12,6 @@ export function Hero({ t }: { t: Content }) {
       id: site.id,
       color: site.color,
       start: site.start,
-      planned: site.planned,
       image: site.image,
       name: t.map.names[site.id],
       domain: project.domain!,

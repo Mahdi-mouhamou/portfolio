@@ -30,13 +30,13 @@ Static one-page portfolio for recruiters, on the Next.js 16 App Router with CSS 
 
 **Content.** All text lives in `src/content/fr.ts` and `en.ts`, both typed by `Content` in `types.ts`: a missing translation fails the build. Data shared by both languages (contact details, URLs, tech lists, screenshots, map lines) is in `site.ts`. Adding a project means a new `ProjectId`, an entry in `projects` in `site.ts`, and its text in both languages.
 
-The text comes from the CV served at `public/cv.pdf`. Keep the site and the CV consistent, and do not add figures, clients or projects that are not in the CV.
+The text comes from the CV served at `public/cv.pdf`. The one known difference: business.fibladi.com is now fully migrated to Next.js, while the PDF still says the migration was prepared. Otherwise keep the site and the CV consistent, and do not add figures, clients or projects that are not in the CV.
 
-**Migration map.** `MigrationMap.tsx` draws one line per site across the `stages` Laravel, React and Next.js, and shows the selected site's screenshot. `mapSites` in `site.ts` must stay sorted by `start`, because the shared station capsules span the first N rows. `planned: true` draws the last step dashed. The grid in `MigrationMap.module.css` assumes 3 stages and 4 lines.
+**Migration map.** `MigrationMap.tsx` draws one line per site across the `stages` Laravel, React and Next.js, and shows the selected site's screenshot. `mapSites` in `site.ts` must stay sorted by `start`, because the shared station capsules span the first N rows. The grid in `MigrationMap.module.css` assumes 3 stages and 4 lines.
 
 Only `MigrationMap`, `ContactForm` and `ThemeToggle` are client components.
 
-**Design rules.** The owner rejects anything that looks AI-generated: earlier versions with Overpass, a pale blue-grey background with a petrol accent, oversized titles and heavy/light title contrast were all refused. What was kept:
+**Design rules.** The look is deliberately plain, in line with the CV. Keep these choices:
 - Arial (system font, no web font), in 400 and 700, without negative letter-spacing.
 - White page, near-black text and accent. Colour comes only from the orange, purple and green lines of the map and the MM monogram (`Monogram.tsx`), which are the real colours of the Fibladi sites.
 - Variables are in `src/app/globals.css`; `opengraph-image.tsx` and `icon.svg` repeat the values as hex because CSS variables do not work there.

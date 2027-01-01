@@ -28,7 +28,6 @@ export const en: Content = {
   map: {
     title: "Four sites, from Laravel to Next.js",
     hint: "Pick a line to see the site.",
-    planned: "Migration prepared",
     visit: "Open the site",
     screenshot: "Screenshot of",
     names: { shop: "Shop", job: "Jobs", fibladi: "Fibladi", business: "Business" },
@@ -62,7 +61,7 @@ export const en: Content = {
         kind: "business listings",
         points: [
           "Built the React SPA in French and Arabic.",
-          "Prepared its migration to Next.js, with ISR caching, a company directory and PWA support.",
+          "Migrated the SPA to Next.js, with ISR caching, a company directory and PWA support.",
         ],
       },
       ana: {

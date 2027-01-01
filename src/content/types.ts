@@ -44,7 +44,6 @@ export type Content = {
   map: {
     title: string;
     hint: string;
-    planned: string;
     visit: string;
     screenshot: string;
     names: Record<MapSiteId, string>;

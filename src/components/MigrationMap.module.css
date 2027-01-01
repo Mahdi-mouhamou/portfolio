@@ -110,10 +110,6 @@
   background: var(--line);
 }
 
-.stop[data-planned]::before {
-  background: repeating-linear-gradient(90deg, var(--line) 0 0.625rem, transparent 0.625rem 1rem);
-}
-
 .stop[data-stop]::after {
   content: "";
   position: absolute;
@@ -126,26 +122,6 @@
   border: 3px solid var(--line);
   border-radius: 50%;
   background: var(--line);
-}
-
-.stop[data-planned]::after {
-  background: var(--bg);
-}
-
-.legend {
-  display: flex;
-  align-items: center;
-  gap: 0.625rem;
-  margin-top: 0.75rem;
-  padding-left: 0.875rem;
-  font-size: 0.9375rem;
-  color: var(--muted);
-}
-
-.legend span {
-  width: 2.25rem;
-  height: 0.5rem;
-  background: repeating-linear-gradient(90deg, var(--line-fibladi) 0 0.625rem, transparent 0.625rem 1rem);
 }
 
 .figure {

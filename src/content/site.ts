@@ -24,7 +24,6 @@ export const stages = ["Laravel", "React", "Next.js"] as const;
 /**
  * Lignes de la carte des migrations.
  * `start` : index de la première station dans `stages`.
- * `planned` : dernière étape préparée (pointillés).
  * `note` : index de la réalisation affichée sous la capture.
  * Les lignes sont triées par `start` : les stations communes en dépendent.
  */
@@ -32,14 +31,13 @@ export const mapSites: {
   id: MapSiteId;
   color: string;
   start: number;
-  planned: boolean;
   note: number;
   image: StaticImageData;
 }[] = [
-  { id: "shop", color: "var(--line-shop)", start: 0, planned: false, note: 0, image: shop },
-  { id: "job", color: "var(--line-job)", start: 0, planned: false, note: 0, image: job },
-  { id: "fibladi", color: "var(--line-fibladi)", start: 1, planned: false, note: 0, image: fibladi },
-  { id: "business", color: "var(--line-fibladi)", start: 1, planned: true, note: 1, image: business },
+  { id: "shop", color: "var(--line-shop)", start: 0, note: 0, image: shop },
+  { id: "job", color: "var(--line-job)", start: 0, note: 0, image: job },
+  { id: "fibladi", color: "var(--line-fibladi)", start: 1, note: 0, image: fibladi },
+  { id: "business", color: "var(--line-fibladi)", start: 1, note: 1, image: business },
 ];
 
 export const projects: {
