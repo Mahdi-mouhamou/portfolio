@@ -26,7 +26,7 @@ export function Hero({ t }: { t: Content }) {
     <div className={styles.hero}>
       <div className={styles.intro}>
         <h1 className={styles.title}>
-          {person.name}, <span>{t.hero.role}</span>
+          {person.name} <span>{t.hero.role}</span>
         </h1>
         <Monogram className={styles.monogram} />
         <div className={styles.text}>

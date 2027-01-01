@@ -16,7 +16,7 @@ export const en: Content = {
     language: "Language",
   },
   hero: {
-    role: "full-stack developer",
+    role: "Full-stack developer",
     intro:
       "Since 2025, I have been designing, migrating and optimising the websites of Fibladi, an Algerian portal: from Laravel to React, then from React to Next.js. I work equally well in a team or on my own.",
     location: "Tidjelabine, Boumerdès, Algeria",

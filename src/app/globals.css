@@ -11,12 +11,11 @@
   --line-job: #8400b1;
   --line-fibladi: #248c00;
 
-  --font-display: var(--font-overpass), "Helvetica Neue", Arial, sans-serif;
-  --font-body: var(--font-source-sans), "Segoe UI", Arial, sans-serif;
+  --font: var(--font-alegreya-sans), "Gill Sans", Calibri, sans-serif;
 
   --page: 72rem;
   --gutter: clamp(1.125rem, 4vw, 3rem);
-  --section: clamp(4rem, 9vw, 7rem);
+  --section: clamp(3.5rem, 7vw, 5.5rem);
   --label-col: 17rem;
   --radius: 0.625rem;
 }
@@ -39,17 +38,17 @@ html {
 body {
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-body);
-  font-size: 1.125rem;
-  line-height: 1.55;
+  font-family: var(--font);
+  font-size: 1.25rem;
+  line-height: 1.45;
   -webkit-font-smoothing: antialiased;
 }
 
 h1,
 h2,
 h3 {
-  font-family: var(--font-display);
-  line-height: 1.1;
+  font-weight: 700;
+  line-height: 1.2;
   text-wrap: balance;
 }
 

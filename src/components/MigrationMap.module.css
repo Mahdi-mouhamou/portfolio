@@ -11,9 +11,8 @@
 }
 
 .head h2 {
-  font-size: clamp(1.5rem, 3vw, 2rem);
-  font-weight: 700;
-  letter-spacing: -0.01em;
+  font-size: 2rem;
+  color: var(--petrol);
 }
 
 .head p {
@@ -37,8 +36,7 @@
 
 .stages {
   padding-bottom: 0.625rem;
-  font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 700;
   text-align: center;
 }
 
@@ -92,13 +90,8 @@
 
 .name {
   padding-left: 0.875rem;
-  font-family: var(--font-display);
-  font-size: 1.1875rem;
-  font-weight: 600;
-}
-
-.line[aria-pressed="true"] .name {
-  font-weight: 800;
+  font-size: 1.3125rem;
+  font-weight: 700;
 }
 
 .stop {
@@ -146,7 +139,7 @@
   gap: 0.625rem;
   margin-top: 0.75rem;
   padding-left: 0.875rem;
-  font-size: 1rem;
+  font-size: 1.125rem;
   color: var(--muted);
 }
 
@@ -187,7 +180,7 @@
 .caption a {
   display: inline-block;
   margin-top: 0.5rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 @media (max-width: 60rem) {
@@ -213,6 +206,6 @@
 
   .name {
     padding-left: 0.625rem;
-    font-size: 1.0625rem;
+    font-size: 1.1875rem;
   }
 }

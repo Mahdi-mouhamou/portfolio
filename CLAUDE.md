@@ -36,6 +36,6 @@ The text comes from the CV served at `public/cv.pdf`. Keep the site and the CV c
 
 Only `MigrationMap` and `ContactForm` are client components.
 
-**Design rules.** Colours, fonts and spacing are CSS variables in `src/app/globals.css`. The orange, purple and green line colours are reserved for the map and the MM monogram (`Monogram.tsx`); `opengraph-image.tsx` and `icon.svg` repeat them as hex values because CSS variables do not work there. Motion only follows a user action and respects `prefers-reduced-motion`.
+**Design rules.** Colours, fonts and spacing are CSS variables in `src/app/globals.css`. The orange, purple and green line colours are reserved for the map and the MM monogram (`Monogram.tsx`); `opengraph-image.tsx` and `icon.svg` repeat them as hex values because CSS variables do not work there. The only typeface is Alegreya Sans, in weights 400 and 700, without negative letter-spacing; the owner rejected Overpass with Source Sans 3 and the heavy/light title contrast as looking AI-generated. Motion only follows a user action and respects `prefers-reduced-motion`.
 
 Screenshots in `src/assets/` are 1280×800 captures of public pages. Avoid personal data, logged-in views and news photos in them.

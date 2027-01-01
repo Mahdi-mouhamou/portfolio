@@ -11,15 +11,16 @@
 }
 
 .title {
-  font-size: clamp(2.375rem, 6vw, 4.25rem);
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  line-height: 1.02;
+  font-size: clamp(2.375rem, 5vw, 3.25rem);
+  line-height: 1.1;
 }
 
 .title span {
   display: block;
-  font-weight: 300;
+  margin-top: 0.25rem;
+  font-size: clamp(1.5rem, 3vw, 1.875rem);
+  font-weight: 400;
+  color: var(--petrol);
 }
 
 .monogram {
@@ -33,12 +34,12 @@
 .text {
   max-width: 36rem;
   margin-top: 1.5rem;
-  font-size: 1.25rem;
+  font-size: 1.375rem;
 }
 
 .location {
   margin-top: 0.75rem;
-  font-size: 1.0625rem;
+  font-size: 1.1875rem;
   color: var(--muted);
 }
 
@@ -55,7 +56,7 @@
   border-radius: var(--radius);
   background: var(--petrol);
   color: #fff;
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
   transition: background-color 150ms;
 }

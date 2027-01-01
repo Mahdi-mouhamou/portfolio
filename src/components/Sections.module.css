@@ -5,9 +5,8 @@
 }
 
 .section h2 {
-  font-size: clamp(2rem, 4.5vw, 3rem);
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  font-size: 2rem;
+  color: var(--petrol);
 }
 
 .note {
@@ -36,8 +35,7 @@
 
 .project,
 .role {
-  font-size: 1.375rem;
-  font-weight: 700;
+  font-size: 1.4375rem;
 }
 
 .project {
@@ -51,7 +49,7 @@
 }
 
 .period {
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: lining-nums tabular-nums;
 }
 
 .role {
@@ -84,7 +82,6 @@
 }
 
 .list dt {
-  font-family: var(--font-display);
   font-weight: 700;
   line-height: 1.35;
 }
