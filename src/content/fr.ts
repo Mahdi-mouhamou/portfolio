@@ -13,6 +13,7 @@ export const fr: Content = {
     experience: "Parcours",
     skills: "Compétences",
     contact: "Contact",
+    language: "Langue",
     toDark: "Passer en mode sombre",
     toLight: "Passer en mode clair",
   },
