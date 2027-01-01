@@ -1,6 +1,7 @@
 import { localePath } from "@/content";
 import { person } from "@/content/site";
 import type { Content, Locale } from "@/content/types";
+import { Flag } from "./Flag";
 import styles from "./Header.module.css";
 import { Logo } from "./Monogram";
 import { ThemeToggle } from "./ThemeToggle";
@@ -38,6 +39,7 @@ export function Header({ locale, t }: { locale: Locale; t: Content }) {
                 aria-label={`${l.short}, ${l.name}`}
                 aria-current={l.locale === locale ? "page" : undefined}
               >
+                <Flag locale={l.locale} />
                 {l.short}
               </a>
             ))}

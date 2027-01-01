@@ -62,24 +62,29 @@
 
 .languages {
   display: flex;
+  gap: 0.9rem;
 }
 
 .languages a {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
   color: var(--muted);
 }
 
-.languages a + a::before {
-  content: "/";
-  display: inline-block;
-  margin-inline: 0.4rem;
-  color: var(--muted);
+.languages svg {
+  outline: 1px solid var(--border);
+  opacity: 0.55;
 }
 
 .languages a[aria-current] {
   color: var(--ink);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.3em;
+  font-weight: 700;
+}
+
+.languages a[aria-current] svg,
+.languages a:hover svg {
+  opacity: 1;
 }
 
 /* Sur mobile, le logo et la langue défilent ; seule la ligne de navigation reste fixe. */
